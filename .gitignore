@@ -1,0 +1,38 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python
+.venv/
+__pycache__/
+server/__pycache__/
+*.pyc
+
+# Node
+node_modules/
+client/node_modules/
+client/dist/
+dist/
+dist-ssr/
+
+# Environment / secrets
+server/.env
+
+# Generated HLS streams (keep dir via .gitkeep)
+server/static/streams/**
+!server/static/streams/.gitkeep
+
+# Vite local config
+*.local
+
+# IDE
+.vscode/
+!.vscode/extensions.json
+.idea
